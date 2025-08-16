@@ -1,0 +1,36 @@
+/* Altura desejada para cada slide */
+.carousel-inner,
+.carousel-item {
+    height: 400px;  /* ajuste esse valor conforme a necessidade */
+}
+
+/* Faz a imagem preencher 100% do slide e cortar sem distorcer */
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*ajustar a aultura da logo*/
+#logo_dojo {
+    height: 250px;
+}
+
+/*o indicador do carrosel inativo cor escura*/
+.carousel-indicators [data-bs-target] {
+    background-color: var(--bs-dark);
+}
+
+/*A cor do item ativo no indicador de carrousel*/
+.carousel-indicators .active {
+    background-color: var(--bs-danger);
+}
+
+/* Tamanho imagem desktop*/
+@media (min-width: 992px) {
+    .imagem-desktop {
+        max-height: 100px;
+        width: auto;
+        }
+}
+
